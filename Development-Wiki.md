@@ -4,4 +4,4 @@ For usage instructions please see the [README](https://github.com/in03/Resolve-P
 
 Here are some useful links pertaining to this repo's development:
 
-[How to Contribute](https://github.com/in03/Resolve-Proxy-Encoder/wiki/How-to-Contribute)
+[Contribution Guide](https://github.com/in03/Resolve-Proxy-Encoder/wiki/Contribution-Guide)
